@@ -1,23 +1,26 @@
-# Gerador de Contratos - DigieCred
+GERADOR DE CONTRATOS DIGIECRED - VERSÃO 2
 
-## Como usar localmente
-Abra o arquivo `index.html` no navegador e preencha os dados.
+Esta versão NÃO usa campos editáveis de PDF.
+Ela usa o PDF original como base fixa e escreve os dados em coordenadas exatas.
+Isso evita campos tortos, textos cortados e duplicação de R$.
 
-## Como publicar grátis no GitHub Pages
-1. Crie uma conta no GitHub.
-2. Crie um repositório novo, por exemplo: `contratos-digiecred`.
-3. Envie estes arquivos para o repositório:
-   - `index.html`
-   - `style.css`
-   - `script.js`
-   - `Contrato_DigieCred_Campos_Editaveis.pdf`
-4. No GitHub, vá em:
-   Settings > Pages
-5. Em "Build and deployment", escolha:
-   Source: Deploy from a branch
-   Branch: main
-   Folder: /root
-6. Salve e aguarde o link do site aparecer.
+ARQUIVOS:
+- index.html
+- style.css
+- script.js
+- Contrato_Emprestimo_DigieCred.pdf
+- assinatura_digiecred.png
 
-## Observação
-O sistema não salva dados e não envia nada para servidor. O PDF é gerado no próprio navegador do funcionário.
+COMO PUBLICAR NO GITHUB PAGES:
+1. Apague os arquivos antigos do repositório ou substitua por estes.
+2. Envie todos os arquivos para a raiz do repositório.
+3. No GitHub, vá em Settings > Pages.
+4. Source: Deploy from a branch.
+5. Branch: main.
+6. Folder: /root.
+7. Clique em Save.
+8. Aguarde alguns minutos e abra o link gerado.
+
+IMPORTANTE:
+Os arquivos precisam estar na raiz do repositório, e não dentro de uma pasta.
+O sistema não salva dados. O PDF é gerado no navegador do funcionário.
