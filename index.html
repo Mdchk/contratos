@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gerador de Contratos - DigieCred</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <section class="card">
+      <h1>Gerador de Contratos</h1>
+      <p class="sub">Preencha os dados do cliente e baixe o contrato em PDF.</p>
+
+      <form id="contractForm">
+        <h2>Dados do cliente</h2>
+        <div class="grid">
+          <label>Nome completo<input name="NOME_CLIENTE" required></label>
+          <label>Nacionalidade<input name="NACIONALIDADE"></label>
+          <label>Profissão<input name="PROFISSAO"></label>
+          <label>Estado civil<input name="ESTADO_CIVIL"></label>
+          <label>RG<input name="RG"></label>
+          <label>CPF<input name="CPF" required></label>
+          <label>WhatsApp<input name="WHATSAPP"></label>
+          <label>Endereço<input name="ENDERECO"></label>
+          <label>Bairro<input name="BAIRRO"></label>
+          <label>Cidade<input name="CIDADE"></label>
+          <label>UF<input name="UF" maxlength="2"></label>
+          <label>CEP<input name="CEP"></label>
+        </div>
+
+        <h2>Dados do empréstimo</h2>
+        <div class="grid">
+          <label>Valor do empréstimo<input name="VALOR_EMPRESTIMO" placeholder="2.500,00" required></label>
+          <label>Valor por extenso<input name="VALOR_EXTENSO" placeholder="dois mil e quinhentos reais"></label>
+          <label>Quantidade de parcelas<input name="QTD_PARCELAS" placeholder="48" required></label>
+          <label>Valor da parcela<input name="VALOR_PARCELA" placeholder="106,43" required></label>
+          <label>Data do contrato<input name="DATA_CONTRATO" type="date"></label>
+        </div>
+
+        <h2>Dados bancários</h2>
+        <div class="grid">
+          <label>Banco<input name="BANCO"></label>
+          <label>Agência<input name="AGENCIA"></label>
+          <label>Conta<input name="CONTA"></label>
+          <label>Tipo de conta
+            <select name="TIPO_CONTA">
+              <option value="">Selecione</option>
+              <option value="Corrente">Corrente</option>
+              <option value="Poupança">Poupança</option>
+            </select>
+          </label>
+          <label>Chave PIX<input name="CHAVE_PIX"></label>
+        </div>
+
+        <button type="submit" id="btnGerar">Gerar e baixar contrato</button>
+        <p id="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <script src="https://unpkg.com/pdf-lib/dist/pdf-lib.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
