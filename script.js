@@ -107,11 +107,11 @@ async function gerarContrato(dados) {
   drawTop(p2, `São Paulo, ${dataContrato}.`, 56, 737, 9, font, black, 180);
 
   // Página 3 - Assinatura da empresa e CPF do contratante
-  const sigDims = assinatura.scale(0.22);
+  const sigDims = assinatura.scale(0.42);
 
 p3.drawImage(assinatura, {
-  x: 155,
-  y: p3.getHeight() - 125,
+  x: 125,
+  y: p3.getHeight() - 105,
   width: sigDims.width,
   height: sigDims.height
 });
